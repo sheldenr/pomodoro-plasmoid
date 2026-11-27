@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Pomodoro Tracker"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Lightweight Pomodoro timer with panel icon, desktop notifications, and completion sounds",
+        "EnabledByDefault": true,
+        "Icon": "chronometer",
+        "Id": "dev.pomodoro.tracker",
+        "License": "GPL-3.0-or-later",
+        "Name": "Pomodoro Tracker",
+        "Version": "1.0.0"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
